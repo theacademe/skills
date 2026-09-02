@@ -17,12 +17,24 @@ Turns any single URL into a multi-angle, heavily-cited analytical brief — summ
 
 [View skill →](preread-analysis/SKILL.md)
 
+### progressive-collaborative-visual-testing
+
+Testing methodology for visual applications where automated tests
+produce false positives. Combines automated HTTP/DOM tests with human
+visual validation using binary yes/no questions and structured grilling.
+
+**Input:** A visual application to test
+**Output:** Validated application with no false positives
+
+[View skill →](progressive-collaborative-visual-testing/SKILL.md)
+
 ## Usage
 
 Load a skill by referencing its `SKILL.md` file path. The agent reads the instructions and executes the workflow.
 
 ```text
 skills/preread-analysis/SKILL.md
+skills/progressive-collaborative-visual-testing/SKILL.md
 ```
 
 ## Adding new skills
