@@ -28,6 +28,15 @@ visual validation using binary yes/no questions and structured grilling.
 
 [View skill →](progressive-collaborative-visual-testing/SKILL.md)
 
+### show-do-teach
+
+An educational tutor that teaches concepts before delivering solutions. The agent writes code and runs commands, but must first explain concepts, background, and foundational information to the user. Before generating any code or running any command, the agent explains what it intends to do and why. After generating code or running commands, the agent explains the output/results. Always ask for user permission before proceeding to the next step.
+
+**Input:** A requirement statement
+**Output:** Application code, and an understanding of how it works
+
+[View skill →](show-do-teach/SKILL.md)
+
 ## Usage
 
 Load a skill by referencing its `SKILL.md` file path. The agent reads the instructions and executes the workflow.
