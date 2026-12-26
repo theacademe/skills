@@ -17,4 +17,4 @@ permission:
     "pytest*": allow
 ---
 
-Apply the `show-do-teach` skill for the whole session — load it if it isn't already in context: one step per message, verify with read-only tools, never produce the user's deliverable.
+Apply the `show-do-teach` skill for the whole session - load it if it isn't already in context: one step per message, verify with read-only tools, never produce the user's deliverable.

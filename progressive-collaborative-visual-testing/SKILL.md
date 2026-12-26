@@ -10,6 +10,11 @@ description: >
   Build incrementally, validate visually at each step, and combine
   automated tests with human confirmation using binary yes/no questions
   and structured grilling.
+author: "theacademe"
+version: "1.0.0"
+license: "MIT"
+metadata:
+  tags: [testing, visualization, quality-assurance, automation, hybrid-validation]
 ---
 
 # Progressive Collaborative Visual Testing

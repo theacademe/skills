@@ -1,6 +1,6 @@
 # preread-analysis
 
-A structured prompt that turns any single URL into a multi-angle, heavily-cited analytical brief — summary, simplification, critique, alternatives, and learning path — all in one formatted document.
+A structured prompt that turns any single URL into a multi-angle, heavily-cited analytical brief - summary, simplification, critique, alternatives, and learning path - all in one formatted document.
 
 ## How it works
 
@@ -27,4 +27,4 @@ The agent reads `SKILL.md` and executes the workflow end-to-end. No additional s
 
 ## License
 
-MIT — see [LICENSE](LICENSE)
+MIT - see [LICENSE](LICENSE)
