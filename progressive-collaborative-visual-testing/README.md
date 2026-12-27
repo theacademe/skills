@@ -37,6 +37,28 @@ Window → Core UI → Interactivity → Framework → Data → Features
 Each step requires human visual confirmation before proceeding. If
 something breaks, diagnose with structured grilling before continuing.
 
+## When to use
+
+- Automated tests pass but users report the app is broken
+- The test runner's browser renders differently than the target environment
+- The app has visual states (spinners, animations, layouts) that
+  code-only tests miss
+- Testing a desktop webview app (NeutralinoJS, Tauri, Electron)
+- Testing a game engine or graphical application (Unity, Unreal, Godot)
+- The agent cannot determine pass/fail from HTTP status or DOM alone
+
+## When NOT to use
+
+- Pure backend/API testing with no visual component
+- Static site generation where HTML equals rendered output
+- Environments where the test runner and the target renderer are identical
+
+## Prerequisites
+
+- A visual application to test (desktop webview, game engine, mobile view)
+- A human who can provide binary yes/no visual validation
+- Automated testing tools for HTTP/DOM checks (the human supplements these)
+
 ## Key Concepts
 
 ### Progressive Testing
@@ -60,6 +82,17 @@ assumptions:
   browser testing?
 - ❓ Are there known test runner quirks for this environment?
 - ❓ What does 'working' look like visually?
+
+## Grilling integration
+
+Grilling feeds into both the **workflow** and the **validation loop**:
+
+1. Before starting a new step, ask questions to confirm the environment is ready.
+2. After each incremental change, ask yes/no questions to validate.
+3. When a question fails, drill into what broke using targeted questions.
+
+This creates a feedback loop that catches issues before they compound and
+prevents agents from guessing at visual correctness.
 
 ### Binary Yes/No Questions
 
