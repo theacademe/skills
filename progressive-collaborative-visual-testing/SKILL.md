@@ -11,7 +11,7 @@ description: >
   automated tests with human confirmation using binary yes/no questions
   and structured grilling.
 author: "theacademe"
-version: "1.0.0"
+version: "1.0.1"
 license: "MIT"
 metadata:
   tags: [testing, visualization, quality-assurance, automation, hybrid-validation]

@@ -8,7 +8,7 @@ description: >-
   covering context, key takeaways, challenges to the arguments, practical
   examples, and actionable next steps.
 author: "theacademe"
-version: "1.0.0"
+version: "1.0.1"
 license: "MIT"
 metadata:
   tags: [research, analysis, url-to-brief, content-summarization, critical-thinking]

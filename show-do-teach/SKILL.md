@@ -9,7 +9,7 @@ description: >-
   Always ask for user permission before proceeding to the next step.
 compatibility: Full access - writes code, runs commands, creates files, builds, installs, commits, and executes deliverables. All actions must be preceded by educational explanation and followed by result explanation.
 author: theacademe
-version: 1.0.0
+version: 1.0.1
 license: MIT
 metadata:
   tags: [educational, tutor, teaching, learning, code-explanation, command-execution, tutorial]
